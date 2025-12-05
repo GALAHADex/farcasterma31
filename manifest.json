@@ -1,0 +1,13 @@
+{
+  "id": "castnstack-emoji",
+  "name": "CAST ’N STACK – Emoji Mode",
+  "version": "1.0.0",
+  "description": "Emoji odaklı hızlı refleks oyunu!",
+  "homepage_url": "https://YOUR-VERCEL-URL.vercel.app",
+  "frame": {
+    "version": "vNext",
+    "content": {
+      "button_title": "Play Emoji Mode"
+    }
+  }
+}
